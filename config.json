@@ -1,0 +1,46 @@
+{
+  "mcp_server": {
+    "command": "/home/pavankrishna/Projets/notebookMcp/notebooklm-mcp/dist/index.js",
+    "args": [],
+    "env": {
+      "HIDE_BROWSER": "true",
+      "PLAYWRIGHT_HEADLESS": "1",
+      "BROWSER_HEADLESS": "1"
+    }
+  },
+  "notebook_name": "STM Publishing Market Digest",
+  "notebook_description": "STM publishing market intelligence digest from curated STM sources",
+  "news_websites": [
+    "https://scholarlykitchen.sspnet.org/",
+    "https://www.researchinformation.info/",
+    "https://www.sspnet.org/",
+    "http://stm-assoc.org/",
+    "https://www.digital-science.com/",
+    "https://www.stm-publishing.com/",
+    "https://www.knowledgespeak.com/",
+    "https://publishingperspectives.com/"
+  ],
+  "email": {
+    "smtp_host": "smtp.example.com",
+    "smtp_port": 465,
+    "use_ssl": true,
+    "sender_email": "digest-sender@example.com",
+    "sender_password": "REPLACE_WITH_APP_PASSWORD",
+    "recipients": [
+      "recipient1@example.com",
+      "recipient2@example.com"
+    ],
+    "subject": "STM Publishing Market Digest - {date}",
+    "brand_name": "TNQ TIMES",
+    "brand_tagline": "STM PUBLISHING MARKET DIGEST"
+  },
+  "cleanup_notebook_after": false,
+  "answer_wait_seconds": 360,
+  "output_file": "stm_publishing_digest_{date}.md",
+  "reuse_existing_notebook": false,
+  "ensure_auth_on_start": true,
+  "auto_reauth": false,
+  "skip_browser_auth": true,
+  "auth_timeout_seconds": 180,
+  "notebook_id": "global-scholarly-publishing-tr"
+}
